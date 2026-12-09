@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Game Centre — Discover, explore, and learn about the best popular, trending, new release, and top-rated video games across all genres.">
+  <title>Game Centre | Enter The World Of Gaming</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- =========================================================
+       NAVIGATION BAR
+  ========================================================= -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="logo" aria-label="Game Centre Home">
+        <span class="logo-icon">
+          <i class="fa-solid fa-gamepad"></i>
+        </span>
+        <span class="logo-text">GAME<span class="logo-accent">CENTRE</span></span>
+      </a>
+
+      <nav class="nav-menu" id="navMenu" aria-label="Primary Navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#games" class="nav-link">Games</a></li>
+          <li><a href="#categories" class="nav-link">Categories</a></li>
+          <li><a href="#news" class="nav-link">Gaming News</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="icon-btn search-toggle-btn"
+          id="navSearchToggle"
+          aria-label="Toggle game search"
+          aria-expanded="false"
+          aria-controls="navSearchDrawer"
+        >
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+
+        <button
+          type="button"
+          class="hamburger"
+          id="hamburgerBtn"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="navMenu"
+        >
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Expandable Navbar Search Bar -->
+    <div class="nav-search-drawer" id="navSearchDrawer" aria-hidden="true">
+      <div class="container nav-search-inner">
+        <form class="nav-search-form" id="navSearchForm" role="search">
+          <i class="fa-solid fa-magnifying-glass search-form-icon" aria-hidden="true"></i>
+          <input
+            type="search"
+            id="navSearchInput"
+            placeholder="Search games by title (e.g., GTA V, Valorant, Minecraft)..."
+            aria-label="Search games by title"
+            autocomplete="off"
+          >
+          <button type="submit" class="btn btn-primary btn-sm">Search</button>
+          <button type="button" class="icon-btn close-search-btn" id="closeSearchBtn" aria-label="Close search bar">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </form>
+        <div class="nav-search-suggestions" id="navSearchSuggestions"></div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         HERO SECTION
+    ========================================================= -->
+    <section class="hero" id="home">
+      <div class="hero-bg" style="background-image: url('images/hero-bg.jpg');" aria-hidden="true"></div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+
+      <div class="container hero-container">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <i class="fa-solid fa-fire"></i>
+            <span>ULTIMATE GAMING DISCOVERY HUB</span>
+          </div>
+
+          <h1 class="hero-title">ENTER THE WORLD OF GAMING</h1>
+          <p class="hero-subtitle">Discover. Play. Explore.</p>
+          <p class="hero-description">
+            Explore blockbuster worlds, track trending esports hits, uncover top-rated masterpieces, and stay ahead with breaking gaming news — all in one vibrant hub.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#games" class="btn btn-primary">
+              <span>Explore Games</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <a href="#about" class="btn btn-outline-light">
+              <span>Discover More</span>
+              <i class="fa-solid fa-compass"></i>
+            </a>
+          </div>
+
+          <div class="hero-stats" aria-label="Platform Highlights">
+            <div class="stat-item">
+              <strong class="stat-value">14+</strong>
+              <span class="stat-label">Featured Titles</span>
+            </div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="stat-item">
+              <strong class="stat-value">8</strong>
+              <span class="stat-label">Core Genres</span>
+            </div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="stat-item">
+              <strong class="stat-value">4.8<i class="fa-solid fa-star stat-star"></i></strong>
+              <span class="stat-label">Avg Rating</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Featured Spotlight Visual -->
+        <aside class="hero-spotlight" aria-label="Featured Game Spotlight">
+          <div class="spotlight-card">
+            <div class="spotlight-media">
+              <img src="images/game-cyberpunk.jpg" alt="Cyberpunk 2077 Night City Artwork">
+              <span class="spotlight-badge">
+                <i class="fa-solid fa-bolt"></i> Spotlight Pick
+              </span>
+            </div>
+            <div class="spotlight-body">
+              <div class="spotlight-meta">
+                <span class="genre-pill">Action RPG</span>
+                <span class="rating-pill"><i class="fa-solid fa-star"></i> 4.8</span>
+              </div>
+              <h2 class="spotlight-title">Cyberpunk 2077</h2>
+              <p class="spotlight-text">Step into Night City, a neon-soaked megalopolis obsessed with power, cyberware, and high-stakes freedom.</p>
+              <button type="button" class="btn btn-primary btn-block open-game-modal" data-game-id="cyberpunk-2077">
+                <span>View Details</span>
+                <i class="fa-solid fa-circle-info"></i>
+              </button>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         ABOUT SECTION
+    ========================================================= -->
+    <section class="section section-lavender" id="about">
+      <div class="container about-grid">
+        <div class="about-media">
+          <div class="about-image-frame">
+            <img src="images/about-gaming.jpg" alt="Modern Game Centre Gaming Studio Setup">
+            <div class="about-floating-card">
+              <i class="fa-solid fa-trophy"></i>
+              <div>
+                <strong>Curated Quality</strong>
+                <span>Verified ratings &amp; deep game guides</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-content">
+          <span class="section-eyebrow">ABOUT GAME CENTRE</span>
+          <h2 class="section-title">Your Gateway To Every Virtual World</h2>
+          <p class="about-lead">
+            Game Centre is built for passionate players who want more than just trailers. Whether you thrive in high-speed street circuits, tactical competitive arenas, or cinematic story-driven adventures, we bring every genre together in one intuitive space.
+          </p>
+          <p class="about-text">
+            Browse curated collections, filter effortlessly by genre, compare community ratings, inspect detailed specs before you play, and follow the biggest industry announcements every day.
+          </p>
+
+          <div class="about-features">
+            <div class="feature-card">
+              <div class="feature-icon">
+                <i class="fa-solid fa-layer-group"></i>
+              </div>
+              <div>
+                <h3>Curated Game Library</h3>
+                <p>Handpicked iconic titles, trending hits, and fresh releases across 8 genres.</p>
+              </div>
+            </div>
+
+            <div class="feature-card">
+              <div class="feature-icon">
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <div>
+                <h3>Trusted Ratings</h3>
+                <p>Clear star scores and critic highlights help you pick your next adventure.</p>
+              </div>
+            </div>
+
+            <div class="feature-card">
+              <div class="feature-icon">
+                <i class="fa-solid fa-filter"></i>
+              </div>
+              <div>
+                <h3>Instant Filtering</h3>
+                <p>Search by title or jump straight into any category with one click.</p>
+              </div>
+            </div>
+
+            <div class="feature-card">
+              <div class="feature-icon">
+                <i class="fa-solid fa-newspaper"></i>
+              </div>
+              <div>
+                <h3>Gaming News Pulse</h3>
+                <p>Stay updated on esports championships, major patches, and hardware leaps.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         POPULAR GAMES SECTION (Interactive Explorer)
+    ========================================================= -->
+    <section class="section section-purple" id="games">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">PLAY &amp; EXPLORE</span>
+            <h2 class="section-title">Popular Games</h2>
+            <p class="section-subtitle">Iconic worlds loved by millions of players worldwide. Search by title or filter by genre.</p>
+          </div>
+          <button type="button" class="btn btn-outline-dark" id="toggleCatalogBtn">
+            <i class="fa-solid fa-grid-2"></i>
+            <span>View Full Library (14)</span>
+          </button>
+        </div>
+
+        <!-- Search & Category Filter Controls -->
+        <div class="explorer-toolbar">
+          <div class="search-box">
+            <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+            <input
+              type="search"
+              id="gameSearchInput"
+              placeholder="Search games by title (e.g., GTA V, Minecraft, Valorant)..."
+              aria-label="Search games by title"
+            >
+            <button type="button" class="clear-input-btn hidden" id="clearSearchBtn" aria-label="Clear search">
+              <i class="fa-solid fa-xmark"></i>
+            </button>
+          </div>
+
+          <div class="sort-box">
+            <label for="gameSortSelect" class="sr-only">Sort games</label>
+            <i class="fa-solid fa-arrow-down-wide-short" aria-hidden="true"></i>
+            <select id="gameSortSelect" aria-label="Sort games">
+              <option value="featured">Sort: Featured</option>
+              <option value="rating-desc">Highest Rated</option>
+              <option value="title-asc">Title (A–Z)</option>
+              <option value="newest">Newest First</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Category Filter Pills -->
+        <div class="filter-pills" id="categoryFilterPills" role="tablist" aria-label="Filter games by category">
+          <button type="button" class="filter-pill active" data-category="All" role="tab" aria-selected="true">All Popular</button>
+          <button type="button" class="filter-pill" data-category="Action" role="tab" aria-selected="false">Action</button>
+          <button type="button" class="filter-pill" data-category="Adventure" role="tab" aria-selected="false">Adventure</button>
+          <button type="button" class="filter-pill" data-category="Racing" role="tab" aria-selected="false">Racing</button>
+          <button type="button" class="filter-pill" data-category="Sports" role="tab" aria-selected="false">Sports</button>
+          <button type="button" class="filter-pill" data-category="Shooting" role="tab" aria-selected="false">Shooting</button>
+          <button type="button" class="filter-pill" data-category="Strategy" role="tab" aria-selected="false">Strategy</button>
+          <button type="button" class="filter-pill" data-category="Simulation" role="tab" aria-selected="false">Simulation</button>
+          <button type="button" class="filter-pill" data-category="Horror" role="tab" aria-selected="false">Horror</button>
+        </div>
+
+        <!-- Active Filter Status -->
+        <div class="filter-status-bar" id="filterStatusBar">
+          <p id="gamesCountText">Showing <strong>6</strong> popular games</p>
+          <button type="button" class="btn-link hidden" id="resetFiltersBtn">
+            <i class="fa-solid fa-rotate-left"></i> Reset Filters
+          </button>
+        </div>
+
+        <!-- Popular / Filtered Games Grid -->
+        <div class="games-grid" id="popularGamesGrid"></div>
+
+        <!-- Empty State -->
+        <div class="empty-state hidden" id="gamesEmptyState">
+          <i class="fa-solid fa-ghost"></i>
+          <h3>No Matching Games Found</h3>
+          <p>We couldn't find any games matching your current search or category filter.</p>
+          <button type="button" class="btn btn-primary" id="emptyResetBtn">Show Popular Games</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         GAME CATEGORIES SECTION
+    ========================================================= -->
+    <section class="section section-lavender" id="categories">
+      <div class="container">
+        <div class="section-header centered">
+          <div>
+            <span class="section-eyebrow">BROWSE BY GENRE</span>
+            <h2 class="section-title">Game Categories</h2>
+            <p class="section-subtitle">Select any category below to instantly filter our game library and jump straight into the action.</p>
+          </div>
+        </div>
+
+        <div class="categories-grid" id="categoriesGrid">
+          <!-- Populated cleanly via JS or static semantic cards; rendered via JS for exact counts & sync -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         TRENDING GAMES SECTION
+    ========================================================= -->
+    <section class="section section-purple" id="trending">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">WHAT EVERYONE IS PLAYING</span>
+            <h2 class="section-title">Trending Games</h2>
+            <p class="section-subtitle">Live community favorites dominating streams, leaderboards, and co-op lobbies right now.</p>
+          </div>
+        </div>
+
+        <div class="games-grid games-grid-4" id="trendingGamesGrid"></div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         NEW RELEASES SECTION
+    ========================================================= -->
+    <section class="section section-lavender" id="new-releases">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">FRESH ON THE SCENE</span>
+            <h2 class="section-title">New Releases</h2>
+            <p class="section-subtitle">The latest blockbusters and standout launches bringing next-gen visuals and gameplay.</p>
+          </div>
+        </div>
+
+        <div class="games-grid games-grid-4" id="newReleasesGrid"></div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         TOP RATED GAMES SECTION
+    ========================================================= -->
+    <section class="section section-purple" id="top-rated">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">CRITICALLY ACCLAIMED</span>
+            <h2 class="section-title">Top Rated Games</h2>
+            <p class="section-subtitle">Highest-scoring masterpieces celebrated by critics and players alike.</p>
+          </div>
+        </div>
+
+        <div class="top-rated-grid" id="topRatedGrid"></div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         GAMING NEWS SECTION
+    ========================================================= -->
+    <section class="section section-lavender" id="news">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">LATEST HEADLINES</span>
+            <h2 class="section-title">Gaming News</h2>
+            <p class="section-subtitle">Stay informed with major tournament recaps, hardware breakthroughs, and developer stories.</p>
+          </div>
+        </div>
+
+        <div class="news-grid" id="newsGrid"></div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         CONTACT SECTION
+    ========================================================= -->
+    <section class="section section-purple" id="contact">
+      <div class="container">
+        <div class="section-header centered">
+          <div>
+            <span class="section-eyebrow">REACH OUT</span>
+            <h2 class="section-title">Contact Us</h2>
+            <p class="section-subtitle">Have a game suggestion, partnership inquiry, or feedback? Drop our team a message.</p>
+          </div>
+        </div>
+
+        <div class="contact-wrapper">
+          <!-- Contact Info Panel -->
+          <div class="contact-info-card">
+            <h3>Connect With Game Centre</h3>
+            <p class="contact-info-intro">
+              Our editorial and community crew is always excited to hear from fellow gamers, indie creators, and esports organizers.
+            </p>
+
+            <ul class="contact-details-list">
+              <li>
+                <span class="contact-icon"><i class="fa-solid fa-location-dot"></i></span>
+                <div>
+                  <strong>Headquarters</strong>
+                  <span>742 Pixel Arena Blvd, Cyber District, CA 94107</span>
+                </div>
+              </li>
+              <li>
+                <span class="contact-icon"><i class="fa-solid fa-envelope"></i></span>
+                <div>
+                  <strong>Email Support</strong>
+                  <span>hello@gamecentre.gg</span>
+                </div>
+              </li>
+              <li>
+                <span class="contact-icon"><i class="fa-solid fa-phone"></i></span>
+                <div>
+                  <strong>Player Hotline</strong>
+                  <span>+1 (555) 842-9024</span>
+                </div>
+              </li>
+              <li>
+                <span class="contact-icon"><i class="fa-solid fa-clock"></i></span>
+                <div>
+                  <strong>Support Hours</strong>
+                  <span>Mon – Sat: 9:00 AM – 9:00 PM PST</span>
+                </div>
+              </li>
+            </ul>
+
+            <div class="contact-socials">
+              <span>Follow our channels:</span>
+              <div class="social-row">
+                <a href="#contact" class="social-circle" aria-label="Discord"><i class="fa-brands fa-discord"></i></a>
+                <a href="#contact" class="social-circle" aria-label="Twitch"><i class="fa-brands fa-twitch"></i></a>
+                <a href="#contact" class="social-circle" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                <a href="#contact" class="social-circle" aria-label="X Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <form class="contact-form-card" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contactName">Your Name <span class="required">*</span></label>
+                <input type="text" id="contactName" name="name" placeholder="Alex Mercer" required>
+                <span class="field-error" id="nameError" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="contactEmail">Email Address <span class="required">*</span></label>
+                <input type="email" id="contactEmail" name="email" placeholder="alex@example.com" required>
+                <span class="field-error" id="emailError" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="contactSubject">Subject <span class="required">*</span></label>
+              <input type="text" id="contactSubject" name="subject" placeholder="Game recommendation or inquiry" required>
+              <span class="field-error" id="subjectError" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="contactMessage">Message <span class="required">*</span></label>
+              <textarea id="contactMessage" name="message" rows="5" placeholder="Tell us what's on your mind..." required></textarea>
+              <span class="field-error" id="messageError" role="alert"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-submit">
+              <span>Send Message</span>
+              <i class="fa-solid fa-paper-plane"></i>
+            </button>
+
+            <div class="form-feedback success hidden" id="formSuccess" role="status">
+              <i class="fa-solid fa-circle-check"></i>
+              <div>
+                <strong>Message Sent Successfully!</strong>
+                <p id="formSuccessText">Thank you for contacting Game Centre. Our team will reply shortly.</p>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER
+  ========================================================= -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="logo footer-logo" aria-label="Game Centre Home">
+          <span class="logo-icon"><i class="fa-solid fa-gamepad"></i></span>
+          <span class="logo-text">GAME<span class="logo-accent">CENTRE</span></span>
+        </a>
+        <p class="footer-desc">
+          Discover. Play. Explore. Your modern destination for curated video games, trusted ratings, genre exploration, and live gaming news.
+        </p>
+        <div class="social-row">
+          <a href="#home" class="social-circle footer-social" aria-label="Discord"><i class="fa-brands fa-discord"></i></a>
+          <a href="#home" class="social-circle footer-social" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          <a href="#home" class="social-circle footer-social" aria-label="Twitch"><i class="fa-brands fa-twitch"></i></a>
+          <a href="#home" class="social-circle footer-social" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-links-group">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#games">Popular Games</a></li>
+          <li><a href="#categories">Categories</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-group">
+        <h4>Discover</h4>
+        <ul>
+          <li><a href="#trending">Trending Games</a></li>
+          <li><a href="#new-releases">New Releases</a></li>
+          <li><a href="#top-rated">Top Rated</a></li>
+          <li><a href="#news">Gaming News</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-group">
+        <h4>Support</h4>
+        <ul>
+          <li><a href="#contact">Contact Team</a></li>
+          <li><a href="#games" id="footerSearchLink">Find A Game</a></li>
+          <li><a href="#top-rated">Review Standards</a></li>
+          <li><a href="#home">Back to Top</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; 2026 Game Centre. All rights reserved.</p>
+        <p class="footer-tagline">Built for Gamers <i class="fa-solid fa-heart"></i> Discover. Play. Explore.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back To Top Button -->
+  <button type="button" class="back-to-top" id="backToTopBtn" aria-label="Back to top">
+    <i class="fa-solid fa-chevron-up"></i>
+  </button>
+
+  <!-- =========================================================
+       GAME DETAILS MODAL
+  ========================================================= -->
+  <div class="modal-backdrop hidden" id="gameModal" role="dialog" aria-modal="true" aria-labelledby="modalGameTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="closeGameModal" aria-label="Close game details">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div class="modal-hero">
+        <img id="modalGameImage" src="" alt="">
+        <div class="modal-hero-overlay"></div>
+        <div class="modal-hero-badges">
+          <span class="genre-pill" id="modalGameGenre"></span>
+          <span class="rating-pill" id="modalGameRating"></span>
+        </div>
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-header-row">
+          <div>
+            <h2 id="modalGameTitle"></h2>
+            <p class="modal-dev-meta" id="modalGameMeta"></p>
+          </div>
+          <button type="button" class="btn btn-outline-dark btn-sm" id="modalFavoriteBtn">
+            <i class="fa-regular fa-heart"></i>
+            <span>Save Favorite</span>
+          </button>
+        </div>
+
+        <div class="modal-stars" id="modalGameStars"></div>
+
+        <p class="modal-description" id="modalGameDescription"></p>
+
+        <div class="modal-info-grid">
+          <div class="modal-info-box">
+            <h4><i class="fa-solid fa-laptop"></i> Platforms</h4>
+            <div class="platform-tags" id="modalGamePlatforms"></div>
+          </div>
+          <div class="modal-info-box">
+            <h4><i class="fa-solid fa-bolt"></i> Key Highlights</h4>
+            <ul class="highlights-list" id="modalGameHighlights"></ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       NEWS ARTICLE MODAL
+  ========================================================= -->
+  <div class="modal-backdrop hidden" id="newsModal" role="dialog" aria-modal="true" aria-labelledby="modalNewsTitle">
+    <div class="modal-dialog modal-dialog-news">
+      <button type="button" class="modal-close" id="closeNewsModal" aria-label="Close news article">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div class="modal-hero modal-hero-sm">
+        <img id="modalNewsImage" src="" alt="">
+        <div class="modal-hero-overlay"></div>
+        <div class="modal-hero-badges">
+          <span class="genre-pill" id="modalNewsTag"></span>
+        </div>
+      </div>
+
+      <div class="modal-body">
+        <p class="modal-news-date" id="modalNewsDate"></p>
+        <h2 id="modalNewsTitle"></h2>
+        <div class="modal-news-content" id="modalNewsContent"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Script -->
+  <script src="script.js"></script>
+</body>
+</html>
